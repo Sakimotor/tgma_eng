@@ -1,0 +1,1402 @@
+[
+ {
+  "addr": "82001ac8",
+  "jp": "見習い",
+  "en": "Amateur"
+ },
+ {
+  "addr": "82001ad0",
+  "jp": "九級",
+  "en": "Kyu 9"
+ },
+ {
+  "addr": "82001ad8",
+  "jp": "八級",
+  "en": "Kyu 8"
+ },
+ {
+  "addr": "82001ae0",
+  "jp": "七級",
+  "en": "Kyu 7"
+ },
+ {
+  "addr": "82001ae8",
+  "jp": "六級",
+  "en": "Kyu 6"
+ },
+ {
+  "addr": "82001af0",
+  "jp": "五級",
+  "en": "Kyu 5"
+ },
+ {
+  "addr": "82001af8",
+  "jp": "四級",
+  "en": "Kyu 4"
+ },
+ {
+  "addr": "82001b00",
+  "jp": "三級",
+  "en": "Kyu 3"
+ },
+ {
+  "addr": "82001b08",
+  "jp": "二級",
+  "en": "Kyu 2"
+ },
+ {
+  "addr": "82001b10",
+  "jp": "一級",
+  "en": "Kyu 1"
+ },
+ {
+  "addr": "82001b18",
+  "jp": "初段",
+  "en": "Dan 1"
+ },
+ {
+  "addr": "82001b20",
+  "jp": "二段",
+  "en": "Dan 2"
+ },
+ {
+  "addr": "82001b28",
+  "jp": "三段",
+  "en": "Dan 3"
+ },
+ {
+  "addr": "82001b30",
+  "jp": "四段",
+  "en": "Dan 4"
+ },
+ {
+  "addr": "82001b38",
+  "jp": "五段",
+  "en": "Dan 5"
+ },
+ {
+  "addr": "82001b40",
+  "jp": "六段",
+  "en": "Dan 6"
+ },
+ {
+  "addr": "82001b48",
+  "jp": "七段",
+  "en": "Dan 7"
+ },
+ {
+  "addr": "82001b50",
+  "jp": "八段",
+  "en": "Dan 8"
+ },
+ {
+  "addr": "82001b58",
+  "jp": "九段",
+  "en": "Dan 9"
+ },
+ {
+  "addr": "82001b60",
+  "jp": "十段",
+  "en": "Dan 10"
+ },
+ {
+  "addr": "82001b68",
+  "jp": "ＴＭ",
+  "en": "TM"
+ },
+ {
+  "addr": "82001bac",
+  "jp": "戻る",
+  "en": "Back"
+ },
+ {
+  "addr": "82001bb4",
+  "jp": "サイクル",
+  "en": "Cycle"
+ },
+ {
+  "addr": "82001bc0",
+  "jp": "テトリス",
+  "en": "Tetris"
+ },
+ {
+  "addr": "82001bcc",
+  "jp": "トリプル",
+  "en": "Triple"
+ },
+ {
+  "addr": "82001bd8",
+  "jp": "ダブル",
+  "en": "Double"
+ },
+ {
+  "addr": "82001be0",
+  "jp": "シングル",
+  "en": "Single"
+ },
+ {
+  "addr": "82001bec",
+  "jp": "アナザー",
+  "en": "Another"
+ },
+ {
+  "addr": "82001bf8",
+  "jp": "ハイスピード２",
+  "en": "High Speed 2"
+ },
+ {
+  "addr": "82001c08",
+  "jp": "ビッグ",
+  "en": "Big"
+ },
+ {
+  "addr": "82001c10",
+  "jp": "イレイサー",
+  "en": "Eraser"
+ },
+ {
+  "addr": "82001c1c",
+  "jp": "レベルスター",
+  "en": "Level Star"
+ },
+ {
+  "addr": "82001c2c",
+  "jp": "ターゲット",
+  "en": "Target"
+ },
+ {
+  "addr": "82001c38",
+  "jp": "ノーマル",
+  "en": "Normal"
+ },
+ {
+  "addr": "82001e4c",
+  "jp": "制限時間",
+  "en": "Time Limit"
+ },
+ {
+  "addr": "82001e94",
+  "jp": "ライン消せ！",
+  "en": " lines to clear!"
+ },
+ {
+  "addr": "82001ea4",
+  "jp": "ステージクリアしろ！",
+  "en": " stages to clear!"
+ },
+ {
+  "addr": "82001ebc",
+  "jp": "回シングルを決めろ！",
+  "en": " Singles to clear!"
+ },
+ {
+  "addr": "82001ed4",
+  "jp": "回ダブルを決めろ！",
+  "en": " Doubles to clear!"
+ },
+ {
+  "addr": "82001ee8",
+  "jp": "回トリプルを決めろ！",
+  "en": " Triples to clear!"
+ },
+ {
+  "addr": "82001f00",
+  "jp": "回テトリスを決めろ！",
+  "en": " Tetrises to clear!"
+ },
+ {
+  "addr": "82001f18",
+  "jp": "サイクルを決めろ！",
+  "en": "Complete a Cycle!"
+ },
+ {
+  "addr": "82001f2c",
+  "jp": "最後のラインをダブルで消せ！",
+  "en": "Finish with a Double!"
+ },
+ {
+  "addr": "82001f68",
+  "jp": "審査",
+  "en": "Exam"
+ },
+ {
+  "addr": "82001f70",
+  "jp": "練習",
+  "en": "Practice"
+ },
+ {
+  "addr": "82001f7c",
+  "jp": "ビッグロード",
+  "en": "Big Road"
+ },
+ {
+  "addr": "82001f8c",
+  "jp": "トリッキーロード",
+  "en": "Tricky Road"
+ },
+ {
+  "addr": "82001fa0",
+  "jp": "グランドロード",
+  "en": "Grand Road"
+ },
+ {
+  "addr": "82001fb0",
+  "jp": "スターロード",
+  "en": "Star Road"
+ },
+ {
+  "addr": "82001fc0",
+  "jp": "アナザーロード",
+  "en": "Another Road"
+ },
+ {
+  "addr": "82001fe0",
+  "jp": "%d位",
+  "en": "#%d"
+ },
+ {
+  "addr": "82001fe8",
+  "jp": "−−−位",
+  "en": "#---"
+ },
+ {
+  "addr": "82002034",
+  "jp": "タイムアタック",
+  "en": "Time Attack"
+ },
+ {
+  "addr": "82002044",
+  "jp": "対戦テトリス",
+  "en": "Versus"
+ },
+ {
+  "addr": "82002054",
+  "jp": "ハイスピード１",
+  "en": "High Speed 1"
+ },
+ {
+  "addr": "820020dc",
+  "jp": " %i勝 %i敗",
+  "en": " %iW %iL"
+ },
+ {
+  "addr": "82002160",
+  "jp": " %i位",
+  "en": " #%i"
+ },
+ {
+  "addr": "82002168",
+  "jp": "昇段審査",
+  "en": "Prom. Exam"
+ },
+ {
+  "addr": "82002174",
+  "jp": "テトリスロード",
+  "en": "Tetris Road"
+ },
+ {
+  "addr": "82002184",
+  "jp": "ＴＡ　ノーマル",
+  "en": "TA Normal"
+ },
+ {
+  "addr": "82002194",
+  "jp": "ＴＡ　ハイスピード１",
+  "en": "TA High Speed 1"
+ },
+ {
+  "addr": "820021ac",
+  "jp": "ＴＡ　ハイスピード２",
+  "en": "TA High Speed 2"
+ },
+ {
+  "addr": "820021c4",
+  "jp": "ＴＡ　アナザー",
+  "en": "TA Another"
+ },
+ {
+  "addr": "820021d4",
+  "jp": "合計",
+  "en": "Total"
+ },
+ {
+  "addr": "820021dc",
+  "jp": "アイテムあり",
+  "en": "Items On"
+ },
+ {
+  "addr": "820021ec",
+  "jp": "アイテムなし",
+  "en": "Items Off"
+ },
+ {
+  "addr": "820021fc",
+  "jp": "勝率",
+  "en": "Win Rate"
+ },
+ {
+  "addr": "82002204",
+  "jp": "プレイヤーマッチ",
+  "en": "Player Match"
+ },
+ {
+  "addr": "82002218",
+  "jp": "ランクマッチ",
+  "en": "Rank Match"
+ },
+ {
+  "addr": "820023c8",
+  "jp": "Ｂ−",
+  "en": "B−"
+ },
+ {
+  "addr": "820023d4",
+  "jp": "Ｂ＋",
+  "en": "B+"
+ },
+ {
+  "addr": "820023dc",
+  "jp": "Ａ−",
+  "en": "A-"
+ },
+ {
+  "addr": "820023e8",
+  "jp": "Ａ＋",
+  "en": "A+"
+ },
+ {
+  "addr": "820023f0",
+  "jp": "Ｓ−",
+  "en": "S-"
+ },
+ {
+  "addr": "820023fc",
+  "jp": "Ｓ＋",
+  "en": "S+"
+ },
+ {
+  "addr": "82002404",
+  "jp": "初心者",
+  "en": "Beginner"
+ },
+ {
+  "addr": "8200240c",
+  "jp": "初級者",
+  "en": "Novice"
+ },
+ {
+  "addr": "82002414",
+  "jp": "中級者",
+  "en": "Intermediate"
+ },
+ {
+  "addr": "8200241c",
+  "jp": "上級者",
+  "en": "Advanced"
+ },
+ {
+  "addr": "82002424",
+  "jp": "超上級者",
+  "en": "Expert"
+ },
+ {
+  "addr": "82002430",
+  "jp": "踏破者",
+  "en": "Conqueror"
+ },
+ {
+  "addr": "820026ac",
+  "jp": "ＬＥＶＥＬ　１",
+  "en": "Level 1"
+ },
+ {
+  "addr": "820026bc",
+  "jp": "ＬＥＶＥＬ　２",
+  "en": "Level 2"
+ },
+ {
+  "addr": "820026cc",
+  "jp": "ＬＥＶＥＬ　３",
+  "en": "Level 3"
+ },
+ {
+  "addr": "820026dc",
+  "jp": "ＬＥＶＥＬ　４",
+  "en": "Level 4"
+ },
+ {
+  "addr": "820026ec",
+  "jp": "ＬＥＶＥＬ　５",
+  "en": "Level 5"
+ },
+ {
+  "addr": "820026fc",
+  "jp": "ＬＥＶＥＬ　６",
+  "en": "Level 6"
+ },
+ {
+  "addr": "8200270c",
+  "jp": "ＬＥＶＥＬ　７",
+  "en": "Level 7"
+ },
+ {
+  "addr": "8200271c",
+  "jp": "ＬＥＶＥＬ　８",
+  "en": "Level 8"
+ },
+ {
+  "addr": "8200272c",
+  "jp": "ＬＥＶＥＬ　９",
+  "en": "Level 9"
+ },
+ {
+  "addr": "8200273c",
+  "jp": "ＬＥＶＥＬ　１０",
+  "en": "Level 10"
+ },
+ {
+  "addr": "82002788",
+  "jp": "ゲームモード「イレイサー」が追加されました！",
+  "en": "\"Eraser\" has been added as a gamemode!"
+ },
+ {
+  "addr": "820027b8",
+  "jp": "ゲームモード「レベルスター」が追加されました！",
+  "en": "\"Level Star\" has been added as a gamemode!"
+ },
+ {
+  "addr": "820027e8",
+  "jp": "ゲームモード「ターゲット」が追加されました！",
+  "en": "\"Target\" has been added as a gamemode!"
+ },
+ {
+  "addr": "82002818",
+  "jp": "ゲームモード「テトリス」に「アナザー」が追加されました！",
+  "en": "\"Another\" was added to the \"Tetris\" gamemode!"
+ },
+ {
+  "addr": "82002854",
+  "jp": "　　に昇格しました！",
+  "en": "Promoted to %s!"
+ },
+ {
+  "addr": "8200286c",
+  "jp": "ゲームモード「テトリス」に「アナザー２」が追加されました！",
+  "en": "\"Another 2\" was added to the \"Tetris\" gamemode!"
+ },
+ {
+  "addr": "820028a8",
+  "jp": "リスタート",
+  "en": "Restart"
+ },
+ {
+  "addr": "820028b4",
+  "jp": "メニューに戻る",
+  "en": "Return to Menu"
+ },
+ {
+  "addr": "820028c4",
+  "jp": "レベル選択に戻る",
+  "en": "Back to Level Select"
+ },
+ {
+  "addr": "820028d8",
+  "jp": "リトライ",
+  "en": "Retry"
+ },
+ {
+  "addr": "820028e4",
+  "jp": "再戦",
+  "en": "Rematch"
+ },
+ {
+  "addr": "820028ec",
+  "jp": "次のレベルへ進む",
+  "en": "Go to Next Level"
+ },
+ {
+  "addr": "82002900",
+  "jp": "：戻る",
+  "en": "Back"
+ },
+ {
+  "addr": "82002908",
+  "jp": "：決定",
+  "en": "Confirm"
+ },
+ {
+  "addr": "82002914",
+  "jp": "：選択",
+  "en": "Select"
+ },
+ {
+  "addr": "82002930",
+  "jp": "プレイヤーが対戦相手を選定できる対戦形式です。",
+  "en": "A battle mode where you can select your opponent."
+ },
+ {
+  "addr": "82002960",
+  "jp": "ゲーマープロフィールのレベルを参照して対戦相手を選定する対戦形式です。",
+  "en": "A battle mode where your opponent is selected according to your level."
+ },
+ {
+  "addr": "820029a8",
+  "jp": "情報を更新しています…",
+  "en": "Updating data..."
+ },
+ {
+  "addr": "820029c0",
+  "jp": "クイックマッチ",
+  "en": "Quickmatch"
+ },
+ {
+  "addr": "820029d0",
+  "jp": "カスタムマッチ",
+  "en": "Custom Match"
+ },
+ {
+  "addr": "820029e0",
+  "jp": "セッション作成",
+  "en": "Create Session"
+ },
+ {
+  "addr": "820029f0",
+  "jp": "マイデータ",
+  "en": "My Data"
+ },
+ {
+  "addr": "820029fc",
+  "jp": "ランキング",
+  "en": "Ranking"
+ },
+ {
+  "addr": "82002a08",
+  "jp": "最適な対戦テトリスセッションを検索します。",
+  "en": "Find the best Versus session."
+ },
+ {
+  "addr": "82002a34",
+  "jp": "条件を設定し、好みのセッションを検索します。",
+  "en": "Find your session according to your criteria."
+ },
+ {
+  "addr": "82002a64",
+  "jp": "自らがホストとなり、セッションを作ります。",
+  "en": "Become host and create a game session."
+ },
+ {
+  "addr": "82002a90",
+  "jp": "Xbox Live モードでの成績を閲覧します。",
+  "en": "View your performance in Xbox Live Mode."
+ },
+ {
+  "addr": "82002ab8",
+  "jp": "タイムアタックと対戦テトリスのランキングを閲覧します。",
+  "en": "View the Time Attack and Versus leaderboards."
+ },
+ {
+  "addr": "82002af0",
+  "jp": "情報を取得しています…",
+  "en": "Retrieving data..."
+ },
+ {
+  "addr": "82002b08",
+  "jp": "個人情報を確認します。",
+  "en": "View your profile."
+ },
+ {
+  "addr": "82002b20",
+  "jp": "取得するランキングのモードを選択してください。",
+  "en": "Select which rankings to view."
+ },
+ {
+  "addr": "82002b50",
+  "jp": "対戦テトリスのランキングです。",
+  "en": "Versus rankings."
+ },
+ {
+  "addr": "82002b70",
+  "jp": "タイムアタックのランキングです。",
+  "en": "Time Attack rankings."
+ },
+ {
+  "addr": "82002b98",
+  "jp": "：先頭へ",
+  "en": "Top"
+ },
+ {
+  "addr": "82002ba8",
+  "jp": "：ゲーマーカード表示",
+  "en": "Gamer Card"
+ },
+ {
+  "addr": "82002bc0",
+  "jp": "：個人情報",
+  "en": "Profile"
+ },
+ {
+  "addr": "82002bcc",
+  "jp": "ゲームモードを選択します。",
+  "en": "Select a game mode."
+ },
+ {
+  "addr": "82002be8",
+  "jp": "Xbox Live ゲームに参加します。",
+  "en": "Join Xbox Live session."
+ },
+ {
+  "addr": "82002c08",
+  "jp": "各種設定を変更します。",
+  "en": "Modify various settings."
+ },
+ {
+  "addr": "82002c20",
+  "jp": "Xbox Live に接続します。",
+  "en": "Connect to Xbox Live."
+ },
+ {
+  "addr": "82002c3c",
+  "jp": "ゲームモード選択",
+  "en": "Select Gamemode"
+ },
+ {
+  "addr": "82002c50",
+  "jp": "Xbox Live メニュー",
+  "en": "Xbox Live Menu"
+ },
+ {
+  "addr": "82002c64",
+  "jp": "オプション",
+  "en": "Settings"
+ },
+ {
+  "addr": "82002c70",
+  "jp": "Xbox Live に接続",
+  "en": "Xbox Live Sessions"
+ },
+ {
+  "addr": "82002c84",
+  "jp": "制限時間内に指定されたブロックをすべて消すモードです。",
+  "en": "Clear all the designated blocks within the time limit."
+ },
+ {
+  "addr": "82002cbc",
+  "jp": "制限時間内に指定されたライン数を消すモードです。",
+  "en": "Clear a set amount of lines within the time limit."
+ },
+ {
+  "addr": "82002cf0",
+  "jp": "制限時間内に指定されたラインを消すモードです。",
+  "en": "Clear a certain line within the time limit."
+ },
+ {
+  "addr": "82002d20",
+  "jp": "プレイヤー同士でテトリスの対戦をするモードです。",
+  "en": "Players battle each other."
+ },
+ {
+  "addr": "82002d54",
+  "jp": "２人で協力してテトリスをプレイするモードです。",
+  "en": "Two players team up to play Tetris."
+ },
+ {
+  "addr": "82002d84",
+  "jp": "スタンダードなテトリスモードです。",
+  "en": "The standard Tetris gamemode."
+ },
+ {
+  "addr": "82002da8",
+  "jp": "ダブルス",
+  "en": "Doubles"
+ },
+ {
+  "addr": "82002db4",
+  "jp": "マッチ",
+  "en": "Match"
+ },
+ {
+  "addr": "82002dbc",
+  "jp": "最初から最高速のアナザーモードです。",
+  "en": "Another mode that begins at full speed."
+ },
+ {
+  "addr": "82002de8",
+  "jp": "ハイスピード２のスピードで、テトリミノの固まる時間が短いモードです。",
+  "en": "High Speed 2 speed, but Tetriminos lock faster."
+ },
+ {
+  "addr": "82002e30",
+  "jp": "テトリミノの大きさが２倍になるモードです。",
+  "en": "Tetriminos are twice as big as usual."
+ },
+ {
+  "addr": "82002e5c",
+  "jp": "最初からテトリミノの落下スピードが最高速のモードです。",
+  "en": "Tetriminos fall at maximum speed from the start."
+ },
+ {
+  "addr": "82002e94",
+  "jp": "テトリミノの落下スピードがノーマルより少し速いモードです。",
+  "en": "Tetriminos fall slightly faster than in Normal."
+ },
+ {
+  "addr": "82002ed0",
+  "jp": "標準的な難易度のモードです。",
+  "en": "Standard difficulty mode."
+ },
+ {
+  "addr": "82002ef0",
+  "jp": "アナザー２",
+  "en": "Another 2"
+ },
+ {
+  "addr": "82002efc",
+  "jp": "ゲーム内の機能を設定します。",
+  "en": "Configure in-game features."
+ },
+ {
+  "addr": "82002f1c",
+  "jp": "ボタンの機能を設定します。",
+  "en": "Configure the controls."
+ },
+ {
+  "addr": "82002f38",
+  "jp": "ゲーム設定",
+  "en": "Game Settings"
+ },
+ {
+  "addr": "82002f44",
+  "jp": "ボタン設定",
+  "en": "Button Controls"
+ },
+ {
+  "addr": "82002f50",
+  "jp": "設定するプレイヤーを選択してください。",
+  "en": "Pick the player you want to configure."
+ },
+ {
+  "addr": "82002f78",
+  "jp": "プレイヤー１",
+  "en": "Player 1"
+ },
+ {
+  "addr": "82002f88",
+  "jp": "プレイヤー２",
+  "en": "Player 2"
+ },
+ {
+  "addr": "82002f98",
+  "jp": "移動・落下のコントローラー操作を設定します。",
+  "en": "Set up controls related to moving and falling."
+ },
+ {
+  "addr": "82002fc8",
+  "jp": "移動・落下操作を左スティックで行います。",
+  "en": "The Left Stick will be used to move/drop."
+ },
+ {
+  "addr": "82002ff4",
+  "jp": "移動・落下操作を方向パッドで行います。",
+  "en": "The D-Pad will be used to move/drop."
+ },
+ {
+  "addr": "8200301c",
+  "jp": "移動・落下操作を左スティック、方向パッドの両方で行います。",
+  "en": "Both Left Stick and D-Pad could control the movement/drop."
+ },
+ {
+  "addr": "82003058",
+  "jp": "テトリミノの回転法則を設定します。",
+  "en": "Set the Tetrimino rotation rule."
+ },
+ {
+  "addr": "8200307c",
+  "jp": "スーパーローテーションシステム。世界標準タイプの回転法則です。",
+  "en": "Super Rotation System. \"World\" rule that follows the Guideline."
+ },
+ {
+  "addr": "820030bc",
+  "jp": "アリカローテーションシステム。アリカ独自の回転法則です。",
+  "en": "Arika Rotation System. Rotation Rule unique to Arika games."
+ },
+ {
+  "addr": "820030f8",
+  "jp": "ＡＲＳに加えて、上を押すと着地、下を押すとロックダウンします。",
+  "en": "In addition to ARS, press up to Sonic Drop and down to Lock."
+ },
+ {
+  "addr": "82003138",
+  "jp": "ゴーストの有無を設定します。",
+  "en": "Show or hide the ghost piece."
+ },
+ {
+  "addr": "82003158",
+  "jp": "ゴーストを表示します。",
+  "en": "Show the Ghost Piece."
+ },
+ {
+  "addr": "82003170",
+  "jp": "ゴーストを表示しません。",
+  "en": "Hide the Ghost Piece."
+ },
+ {
+  "addr": "8200318c",
+  "jp": "先行回転・ホールドの操作タイプを設定します。",
+  "en": "Set the IRS/IHS input type."
+ },
+ {
+  "addr": "820031bc",
+  "jp": "ＴＧＭシリーズの先行回転・ホールド操作です。",
+  "en": "TGM series IRS/IHS input."
+ },
+ {
+  "addr": "820031ec",
+  "jp": "ＴＧＭ　ＡＣＥの新しい先行回転・ホールド操作です。",
+  "en": "TGM ACE's new IRS/IHS input."
+ },
+ {
+  "addr": "82003220",
+  "jp": "左スティック",
+  "en": "Left Stick"
+ },
+ {
+  "addr": "82003230",
+  "jp": "方向パッド",
+  "en": "D-Pad"
+ },
+ {
+  "addr": "8200323c",
+  "jp": "両方",
+  "en": "Both"
+ },
+ {
+  "addr": "82003244",
+  "jp": "ＳＲＳ",
+  "en": "SRS"
+ },
+ {
+  "addr": "8200324c",
+  "jp": "ＡＲＳ",
+  "en": "ARS"
+ },
+ {
+  "addr": "82003254",
+  "jp": "ＡＲＳ２",
+  "en": "ARS2"
+ },
+ {
+  "addr": "82003260",
+  "jp": "あり",
+  "en": "Yes"
+ },
+ {
+  "addr": "82003268",
+  "jp": "なし",
+  "en": "No"
+ },
+ {
+  "addr": "82003270",
+  "jp": "移動・落下",
+  "en": "Moves/Fall"
+ },
+ {
+  "addr": "8200327c",
+  "jp": "回転法則",
+  "en": "Rotation Rule"
+ },
+ {
+  "addr": "82003288",
+  "jp": "ゴースト",
+  "en": "Ghost"
+ },
+ {
+  "addr": "82003294",
+  "jp": "先行回転",
+  "en": "IRS/IHS"
+ },
+ {
+  "addr": "820032a0",
+  "jp": "タイプ２に設定しました。",
+  "en": "Set to Type Number 2."
+ },
+ {
+  "addr": "820032bc",
+  "jp": "タイプ１に設定しました。",
+  "en": "Set to Type Number 1."
+ },
+ {
+  "addr": "820032d8",
+  "jp": "ボタンをタイプ１に設定します。",
+  "en": "Select Button Type Number 1."
+ },
+ {
+  "addr": "820032f8",
+  "jp": "ボタンをタイプ２に設定します。",
+  "en": "Select Button Type Number 2."
+ },
+ {
+  "addr": "82003318",
+  "jp": "ボタン配置を自由に設定します。",
+  "en": "Configure your controls freely."
+ },
+ {
+  "addr": "82003338",
+  "jp": "タイプ１",
+  "en": "Type 1"
+ },
+ {
+  "addr": "82003344",
+  "jp": "タイプ２",
+  "en": "Type 2"
+ },
+ {
+  "addr": "82003350",
+  "jp": "エディット",
+  "en": "Edit"
+ },
+ {
+  "addr": "82003360",
+  "jp": "このままの設定だと、ゲームを正しく遊ぶことが出来ませんがよろしいですか？",
+  "en": "The game cannot be played properly with these settings. Continue?"
+ },
+ {
+  "addr": "820033ac",
+  "jp": "いいえ",
+  "en": "No"
+ },
+ {
+  "addr": "820033b4",
+  "jp": "はい",
+  "en": "Yes"
+ },
+ {
+  "addr": "820033bc",
+  "jp": "各ボタンの機能を設定してください。",
+  "en": "Configure the usage of each button."
+ },
+ {
+  "addr": "820033e8",
+  "jp": "左回転",
+  "en": "Rotate Left"
+ },
+ {
+  "addr": "820033f0",
+  "jp": "右回転",
+  "en": "Rotate Right"
+ },
+ {
+  "addr": "820033f8",
+  "jp": "ホールド",
+  "en": "Hold"
+ },
+ {
+  "addr": "82003404",
+  "jp": "Ａボタン",
+  "en": "A Button"
+ },
+ {
+  "addr": "82003410",
+  "jp": "Ｂボタン",
+  "en": "B Button"
+ },
+ {
+  "addr": "8200341c",
+  "jp": "Ｘボタン",
+  "en": "X Button"
+ },
+ {
+  "addr": "82003428",
+  "jp": "Ｙボタン",
+  "en": "Y Button"
+ },
+ {
+  "addr": "82003434",
+  "jp": "ＬＢ",
+  "en": "LB"
+ },
+ {
+  "addr": "8200343c",
+  "jp": "ＲＢ",
+  "en": "RB"
+ },
+ {
+  "addr": "82003444",
+  "jp": "Ｌトリガー",
+  "en": "L Trigger"
+ },
+ {
+  "addr": "82003450",
+  "jp": "Ｒトリガー",
+  "en": "R Trigger"
+ },
+ {
+  "addr": "8200345c",
+  "jp": "データをセーブ、ロードするデバイスを選択してください。",
+  "en": "Select the device used for saving/loading data."
+ },
+ {
+  "addr": "82003494",
+  "jp": "新規にファイルを作成します。",
+  "en": "Create a new file."
+ },
+ {
+  "addr": "820034b4",
+  "jp": "Xbox Liveから情報を取得しています…",
+  "en": "Loading data from the Xbox Live..."
+ },
+ {
+  "addr": "820034d8",
+  "jp": "指定されたデバイスからデータをロード出来ません。このまま続けますか？",
+  "en": "Unable to load data from the chosen device. Do you wish to continue?"
+ },
+ {
+  "addr": "82003520",
+  "jp": "ロードしています…",
+  "en": "Loading now..."
+ },
+ {
+  "addr": "82003534",
+  "jp": "完了しました。",
+  "en": "Done."
+ },
+ {
+  "addr": "82003548",
+  "jp": "指定されたデバイスにデータをセーブ出来ません。このまま続けますか？",
+  "en": "Cannot save data to the device. Do you still wish to continue?"
+ },
+ {
+  "addr": "8200358c",
+  "jp": "セーブしています…",
+  "en": "Saving the data..."
+ },
+ {
+  "addr": "820035a0",
+  "jp": "オプション内容が変更されました。変更を保存しますか？",
+  "en": "Some options were modified. Do you wish to save them?"
+ },
+ {
+  "addr": "820035d8",
+  "jp": "このまま進めると、ユーザーデータのセーブが出来ませんがよろしいですか？",
+  "en": "You will not be able to save your progress. Do you wish to continue?"
+ },
+ {
+  "addr": "82003620",
+  "jp": "ゲストではゲームをプレイすることが出来ません。確認後、タイトルに戻ります。",
+  "en": "Cannot play as guest. Returning to the title screen."
+ },
+ {
+  "addr": "82003684",
+  "jp": "サインインの変更を行ったので、確認後タイトルに戻ります。",
+  "en": "Login modified. Returning to the title screen."
+ },
+ {
+  "addr": "820036dc",
+  "jp": ":戻る",
+  "en": "Back"
+ },
+ {
+  "addr": "820036f0",
+  "jp": "あったったったったったったったた〜",
+  "en": "Atatatatatatatata~"
+ },
+ {
+  "addr": "82003718",
+  "jp": "女女女！まて！",
+  "en": "No way! Wait!"
+ },
+ {
+  "addr": "82003780",
+  "jp": "毎回選択",
+  "en": "Each Time"
+ },
+ {
+  "addr": "8200378c",
+  "jp": "常に禁止",
+  "en": "Never"
+ },
+ {
+  "addr": "82003798",
+  "jp": "気にしない",
+  "en": "Any"
+ },
+ {
+  "addr": "820037c4",
+  "jp": "おまえか！",
+  "en": "It's You!"
+ },
+ {
+  "addr": "820039d0",
+  "jp": "開始まであと %i 秒  ",
+  "en": "Starting in %i seconds"
+ },
+ {
+  "addr": "820039e8",
+  "jp": "開始",
+  "en": "Start"
+ },
+ {
+  "addr": "820039f0",
+  "jp": "準備ができたらＡボタンを押してください。\n開始まであと %i 秒",
+  "en": "Press A when you are ready.\nStarting in %i seconds"
+ },
+ {
+  "addr": "82003a2c",
+  "jp": "準備ができたらＡボタンを押してください。",
+  "en": "Press A when you are ready."
+ },
+ {
+  "addr": "82003ba0",
+  "jp": "セッションに入ると、現在遊んでいるゲームのデータは破棄されますがよろしいですか？",
+  "en": "Joining a session will discard your current game. Is that OK?"
+ },
+ {
+  "addr": "82003c0c",
+  "jp": "：プレイヤー評価を送る",
+  "en": "Rate Player"
+ },
+ {
+  "addr": "82003c24",
+  "jp": "：テトリス",
+  "en": "Tetris"
+ },
+ {
+  "addr": "82003c44",
+  "jp": "  %s がセッションに参加します  ",
+  "en": "  %s is joining the session"
+ },
+ {
+  "addr": "82003c64",
+  "jp": "%s がセッションから抜けました",
+  "en": "%s has left the session"
+ },
+ {
+  "addr": "82003c88",
+  "jp": "セッションを抜ける",
+  "en": "Leave Session"
+ },
+ {
+  "addr": "82003c9c",
+  "jp": "セッションを終了する",
+  "en": "End Session"
+ },
+ {
+  "addr": "82003cb4",
+  "jp": "メニューを閉じる",
+  "en": "Close Menu"
+ },
+ {
+  "addr": "82003cf0",
+  "jp": "回線状況",
+  "en": "Connection"
+ },
+ {
+  "addr": "82003cfc",
+  "jp": "セッション状況",
+  "en": "Session Status"
+ },
+ {
+  "addr": "82003d18",
+  "jp": "マッチ形式",
+  "en": "Match Type"
+ },
+ {
+  "addr": "82003d24",
+  "jp": "アイテム",
+  "en": "Items"
+ },
+ {
+  "addr": "82003d3c",
+  "jp": "ゲームモード",
+  "en": "Game Mode"
+ },
+ {
+  "addr": "82003d50",
+  "jp": "ホスト",
+  "en": "Host"
+ },
+ {
+  "addr": "82003d60",
+  "jp": "個人情報を確認します",
+  "en": "View your profile"
+ },
+ {
+  "addr": "82003d7c",
+  "jp": "選択",
+  "en": "Select"
+ },
+ {
+  "addr": "82003d84",
+  "jp": "プレイヤー評価を送る",
+  "en": "Rate Player"
+ },
+ {
+  "addr": "82003d9c",
+  "jp": "ゲーマーカード表示",
+  "en": "Gamer Card"
+ },
+ {
+  "addr": "82003db0",
+  "jp": "個人情報",
+  "en": "Profile"
+ },
+ {
+  "addr": "82003dbc",
+  "jp": "画面切替",
+  "en": "Swap Screen"
+ },
+ {
+  "addr": "82003e6c",
+  "jp": "セッションを探しています。",
+  "en": "Looking for a session."
+ },
+ {
+  "addr": "82003ed0",
+  "jp": "人数がいっぱいになったかなくなったため、\nこのセッションには入れませんでした。",
+  "en": "Could not join this session:\nit is full or no longer exists."
+ },
+ {
+  "addr": "82003f20",
+  "jp": "セッションを接続しています。",
+  "en": "Connecting to the session."
+ },
+ {
+  "addr": "82003f40",
+  "jp": "セッションを終了しました。\nXbox Live メニューに戻ります。",
+  "en": "Your session has ended.\nReturning to the Xbox Live Menu."
+ },
+ {
+  "addr": "82003f7c",
+  "jp": "このセッションはなくなりました。",
+  "en": "The session is no longer available."
+ },
+ {
+  "addr": "82003ff4",
+  "jp": " セッションを作成しています。",
+  "en": " Creating a session..."
+ },
+ {
+  "addr": "820040b8",
+  "jp": "テトリスリーグ",
+  "en": "Tetris League"
+ },
+ {
+  "addr": "820040c8",
+  "jp": "常にあり",
+  "en": "Always On"
+ },
+ {
+  "addr": "820040d4",
+  "jp": "常になし",
+  "en": "Always Off"
+ },
+ {
+  "addr": "820040e0",
+  "jp": "近い",
+  "en": "Close"
+ },
+ {
+  "addr": "820040e8",
+  "jp": "オープン",
+  "en": "Open"
+ },
+ {
+  "addr": "820040f4",
+  "jp": "プライベート",
+  "en": "Private"
+ },
+ {
+  "addr": "82004104",
+  "jp": "すべて",
+  "en": "All"
+ },
+ {
+  "addr": "8200410c",
+  "jp": "セッション形式",
+  "en": "Session Format"
+ },
+ {
+  "addr": "8200411c",
+  "jp": "ホスト名",
+  "en": "Hostname"
+ },
+ {
+  "addr": "8200413c",
+  "jp": "セッションの作成",
+  "en": "Create a Session"
+ },
+ {
+  "addr": "82004150",
+  "jp": "この条件でゲームセッションを作成します",
+  "en": "Create a game session with these settings."
+ },
+ {
+  "addr": "8200417c",
+  "jp": "決定",
+  "en": "Confirm"
+ },
+ {
+  "addr": "82004184",
+  "jp": "グレード",
+  "en": "Grade"
+ },
+ {
+  "addr": "82004194",
+  "jp": "検索開始",
+  "en": "Search Now"
+ },
+ {
+  "addr": "820041a0",
+  "jp": "カスタム検索",
+  "en": "Custom Search"
+ },
+ {
+  "addr": "820041b0",
+  "jp": "この条件でゲームセッションを検索します。",
+  "en": "Search for game sessions with these settings."
+ },
+ {
+  "addr": "82004214",
+  "jp": "  Grade  ",
+  "en": "Grade"
+ },
+ {
+  "addr": "82004244",
+  "jp": "合致するゲームセッションはありませんでした。",
+  "en": "There were no suitable game sessions."
+ },
+ {
+  "addr": "82004274",
+  "jp": "セッションを作成",
+  "en": "Create a Session"
+ },
+ {
+  "addr": "82004288",
+  "jp": "再検索",
+  "en": "Search Again"
+ },
+ {
+  "addr": "820042a0",
+  "jp": "セッションを選択",
+  "en": "Select a Session"
+ },
+ {
+  "addr": "820042b4",
+  "jp": "入室するセッションを選択してください。",
+  "en": "Choose the session you wish to join."
+ },
+ {
+  "addr": "820042dc",
+  "jp": "いずれかのボタンを押してください。",
+  "en": "Please press any button."
+ },
+ {
+  "addr": "8201112c",
+  "jp": "キャンセル",
+  "en": "Cancel"
+ },
+ {
+  "addr": "82011138",
+  "jp": "確認",
+  "en": "Confirm"
+ }
+]
